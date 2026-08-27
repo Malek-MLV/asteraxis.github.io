@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Diagram of the AsterAxis MTQ-1 magnetorquer coil showing terminal pads and winding">
+          <defs>
+            <filter id="mtqdg-cyan-glow" x="-20%" y="-20%" width="140%" height="140%">
+              <feGaussianBlur stdDeviation="1.5" result="blur" />
+              <feMerge>
+                <feMergeNode in="blur" />
+                <feMergeNode in="SourceGraphic" />
+              </feMerge>
+            </filter>
+            <style>
+              .mtqdg-dark-line { stroke: #2c3e55; stroke-width: 4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+              .mtqdg-dark-fill { fill: #141c28; stroke: #2c3e55; stroke-width: 4; stroke-linejoin: round; }
+              .mtqdg-cyan-line { stroke: #3cd0eb; stroke-width: 3.5; fill: none; stroke-linecap: round; stroke-linejoin: round; filter: url(#mtqdg-cyan-glow); }
+              .mtqdg-cyan-fill { fill: #3cd0eb; stroke: none; filter: url(#mtqdg-cyan-glow); }
+              .mtqdg-cyan-pad { stroke: #3cd0eb; stroke-width: 3.5; fill: #102433; filter: url(#mtqdg-cyan-glow); }
+              .mtqdg-symbol-line { stroke: #2c3e55; stroke-width: 4.5; stroke-linecap: round; }
+            </style>
+          </defs>
+          <rect x="130" y="100" width="540" height="500" rx="28" class="mtqdg-dark-line"/>
+          <circle cx="180" cy="150" r="18" class="mtqdg-dark-line"/>
+          <circle cx="180" cy="150" r="9" class="mtqdg-dark-line"/>
+          <circle cx="620" cy="150" r="18" class="mtqdg-dark-line"/>
+          <circle cx="620" cy="150" r="9" class="mtqdg-dark-line"/>
+          <circle cx="180" cy="550" r="18" class="mtqdg-dark-line"/>
+          <circle cx="180" cy="550" r="9" class="mtqdg-dark-line"/>
+          <circle cx="620" cy="550" r="18" class="mtqdg-dark-line"/>
+          <circle cx="620" cy="550" r="9" class="mtqdg-dark-line"/>
+          <g>
+            <rect x="215" y="550" width="18" height="85" rx="4" class="mtqdg-dark-fill"/>
+            <rect x="247" y="550" width="18" height="85" rx="4" class="mtqdg-dark-fill"/>
+            <rect x="279" y="550" width="18" height="85" rx="4" class="mtqdg-dark-fill"/>
+            <rect x="311" y="550" width="18" height="85" rx="4" class="mtqdg-dark-fill"/>
+            <rect x="343" y="550" width="18" height="85" rx="4" class="mtqdg-dark-fill"/>
+            <rect x="375" y="550" width="18" height="85" rx="4" class="mtqdg-dark-fill"/>
+            <rect x="407" y="550" width="18" height="85" rx="4" class="mtqdg-dark-fill"/>
+            <rect x="439" y="550" width="18" height="85" rx="4" class="mtqdg-dark-fill"/>
+            <rect x="471" y="550" width="18" height="85" rx="4" class="mtqdg-dark-fill"/>
+            <rect x="503" y="550" width="18" height="85" rx="4" class="mtqdg-dark-fill"/>
+            <rect x="535" y="550" width="18" height="85" rx="4" class="mtqdg-dark-fill"/>
+            <rect x="567" y="550" width="18" height="85" rx="4" class="mtqdg-dark-fill"/>
+          </g>
+          <line x1="185" y1="290" x2="205" y2="290" class="mtqdg-symbol-line"/>
+          <line x1="195" y1="280" x2="195" y2="300" class="mtqdg-symbol-line"/>
+          <line x1="595" y1="290" x2="615" y2="290" class="mtqdg-symbol-line"/>
+          <rect x="175" y="325" width="40" height="40" rx="3" class="mtqdg-cyan-pad"/>
+          <rect x="585" y="325" width="40" height="40" rx="3" class="mtqdg-cyan-pad"/>
+          <path d="M 215 345 L 250 345" class="mtqdg-cyan-line"/>
+          <path d="M 585 345 L 550 345" class="mtqdg-cyan-line"/>
+          <rect x="250" y="190" width="300" height="290" rx="12" class="mtqdg-cyan-line"/>
+          <rect x="268" y="205" width="264" height="260" rx="18" class="mtqdg-cyan-line"/>
+          <rect x="281" y="218" width="238" height="234" rx="16" class="mtqdg-cyan-line"/>
+          <rect x="294" y="231" width="212" height="208" rx="14" class="mtqdg-cyan-line"/>
+          <rect x="307" y="244" width="186" height="182" rx="12" class="mtqdg-cyan-line"/>
+          <rect x="320" y="257" width="160" height="156" rx="10" class="mtqdg-cyan-line"/>
+          <rect x="333" y="270" width="134" height="130" rx="8" class="mtqdg-cyan-line"/>
+          <rect x="355" y="292" width="90" height="86" rx="6" class="mtqdg-cyan-line"/>
+          <line x1="400" y1="190" x2="400" y2="292" class="mtqdg-cyan-line"/>
+          <line x1="400" y1="378" x2="400" y2="480" class="mtqdg-cyan-line"/>
+          <polygon points="268,330 263,340 273,340" class="mtqdg-cyan-fill"/>
+          <polygon points="281,330 276,340 286,340" class="mtqdg-cyan-fill"/>
+          <polygon points="294,330 289,340 299,340" class="mtqdg-cyan-fill"/>
+          <polygon points="307,330 302,340 312,340" class="mtqdg-cyan-fill"/>
+          <polygon points="320,330 315,340 325,340" class="mtqdg-cyan-fill"/>
+          <polygon points="333,330 328,340 338,340" class="mtqdg-cyan-fill"/>
+          <polygon points="532,340 527,330 537,330" class="mtqdg-cyan-fill"/>
+          <polygon points="519,340 514,330 524,330" class="mtqdg-cyan-fill"/>
+          <polygon points="506,340 501,330 511,330" class="mtqdg-cyan-fill"/>
+          <polygon points="493,340 488,330 498,330" class="mtqdg-cyan-fill"/>
+          <polygon points="480,340 475,330 485,330" class="mtqdg-cyan-fill"/>
+          <polygon points="467,340 462,330 472,330" class="mtqdg-cyan-fill"/>
+        </svg>

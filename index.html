@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AsterAxis ADCS Components for Small Satellites</title>
+  <meta name="description" content="AsterAxis designs reaction wheels, magnetorquers, and a control board for CubeSat attitude determination and control, for structures up to 12U." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Michroma&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="visually-hidden" href="#main" style="position:absolute;left:-9999px;top:0;background:var(--cyan);color:var(--ground);padding:0.6em 1em;z-index:100;">Skip to content</a>
+
+<header class="nav" id="siteNav">
+  <div class="nav-inner">
+    <a class="brand" href="#top" aria-label="AsterAxis home">
+      <img class="brand-mark" src="images/logo-icon.png" alt="" width="700" height="540" />
+      <div class="brand-text">
+        <img class="brand-wordmark" src="images/logo-wordmark.png" alt="" width="1280" height="220" />
+        <small>ADCS COMPONENTS</small>
+      </div>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#systems">Systems</a>
+      <a href="#integration">Integration</a>
+      <a href="#engineering">Engineering</a>
+      <a href="#applications">Applications</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-primary small nav-cta" href="mailto:contact@asteraxis.com?subject=Datasheet%20Request">Request Datasheet</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mobileNav" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="mobile-nav" id="mobileNav">
+    <div class="mobile-nav-inner">
+      <a href="#systems">Systems</a>
+      <a href="#integration">Integration</a>
+      <a href="#engineering">Engineering</a>
+      <a href="#applications">Applications</a>
+      <a href="#contact">Contact</a>
+      <a class="btn btn-primary small" href="mailto:contact@asteraxis.com?subject=Datasheet%20Request">Request Datasheet</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="hero-grid-overlay" aria-hidden="true"></div>
+  <div class="hero-inner">
+    <div class="hero-copy">
+      <p class="eyebrow">Attitude Determination &amp; Control Systems</p>
+      <h1>ADCS Hardware for CubeSats</h1>
+      <p class="hero-sub">Reaction wheels, magnetorquers, and a control board, built around a common mechanical and electrical interface for CubeSats up to 12U.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#systems">View Systems</a>
+        <a class="btn btn-ghost" href="mailto:contact@asteraxis.com?subject=Datasheet%20Request">Request Datasheet</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section systems-intro reveal" id="systems">
+  <div class="wrap">
+    <p class="eyebrow">The Stack</p>
+    <h2>One Control Board, Two Actuator Types</h2>
+    <p class="lead">The AsterAxis ADCS stack pairs a control board with two actuator types: reaction wheels for continuous attitude control, and magnetorquers for detumbling and momentum management. The reaction wheel, magnetorquer, and control board can be run together or integrated individually.</p>
+    <div class="system-cards">
+      <a class="system-card" href="#control-board">
+        <svg class="sc-icon" viewBox="0 0 40 40" fill="none"><rect x="6" y="6" width="28" height="28" rx="2" class="dg-rim-stroke" stroke-width="2"/><path d="M13 13h14v14H13z" class="dg-accent-line" fill="none"/><line x1="6" y1="14" x2="2" y2="14" class="dg-line"/><line x1="6" y1="26" x2="2" y2="26" class="dg-line"/><line x1="34" y1="14" x2="38" y2="14" class="dg-line"/><line x1="34" y1="26" x2="38" y2="26" class="dg-line"/></svg>
+        <h3>Control Board</h3>
+        <p>Sensor fusion and closed-loop control for the whole stack.</p>
+        <span class="sc-tag">AsterAxis CB-1 &rarr;</span>
+      </a>
+      <a class="system-card" href="#reaction-wheel">
+        <svg class="sc-icon" viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="14" class="dg-rim-stroke" stroke-width="2"/><circle cx="20" cy="20" r="4" class="dg-line" stroke-width="2"/><path d="M 30 12 A 14 14 0 0 1 30 28" class="dg-accent-line" fill="none"/></svg>
+        <h3>Reaction Wheel</h3>
+        <p>Continuous torque for attitude control and precision slews.</p>
+        <span class="sc-tag">AsterAxis RW-10 &rarr;</span>
+      </a>
+      <a class="system-card" href="#magnetorquer">
+        <svg class="sc-icon" viewBox="0 0 40 40" fill="none"><rect x="12" y="15" width="16" height="10" rx="2" class="dg-fill-surface dg-rim-stroke" stroke-width="2"/><path d="M 12 16 A 10 10 0 0 1 12 24" class="dg-accent-line" fill="none"/><path d="M 28 16 A 10 10 0 0 0 28 24" class="dg-accent-line" fill="none"/></svg>
+        <h3>Magnetorquer</h3>
+        <p>Detumbling and momentum dumping using Earth's magnetic field.</p>
+        <span class="sc-tag">AsterAxis MTQ-1 &rarr;</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="section product reveal" id="control-board">
+  <div class="wrap product-grid">
+    <div class="product-visual">
+      <div class="diagram-frame bracket-frame">
+        <span class="corner corner-tl" aria-hidden="true"></span>
+        <span class="corner corner-tr" aria-hidden="true"></span>
+        <span class="corner corner-bl" aria-hidden="true"></span>
+        <span class="corner corner-br" aria-hidden="true"></span>
+        <img class="diagram" src="images/control-board-diagram.svg" alt="Diagram of the AsterAxis CB-1 control board showing the processor, mounting holes, and edge connector" loading="lazy" />
+      </div>
+    </div>
+    <div class="product-copy">
+      <p class="eyebrow">Determination &amp; Control</p>
+      <h2>ADCS Control Board</h2>
+      <p class="product-model">AsterAxis CB-1 &middot; PC/104-compatible flight computer</p>
+      <p class="lead">AsterAxis CB-1 fuses sun sensor, magnetometer, gyro, and star tracker data into a real-time attitude estimate, then drives the reaction wheels and magnetorquers in closed loop. It handles detumble, sun-pointing, and full 3-axis control.</p>
+      <ul class="feature-list">
+        <li>Onboard EKF attitude determination and B-dot detumble control</li>
+        <li>Four driving channels for reaction wheels and 3 magnetorquers</li>
+      </ul>
+      <div class="spec-table-wrap">
+        <table class="spec-table">
+          <tbody>
+            <tr><th scope="row">Processor</th><td>32-bit ARM Cortex-M7</td></tr>
+            <tr><th scope="row">Power</th><td>0.4 W avg / 0.9 W peak</td></tr>
+            <tr><th scope="row">Mass</th><td>68 g</td></tr>
+            <tr><th scope="row">Envelope</th><td>90 &times; 96 mm, PC/104 footprint</td></tr>
+            <tr><th scope="row">Operating temp.</th><td>&minus;20&deg;C to +60&deg;C</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <a class="btn btn-ghost small" href="mailto:contact@asteraxis.com?subject=AsterAxis%20CB-1%20ICD%20Request">Request Full ICD &rarr;</a>
+    </div>
+  </div>
+</section>
+
+<section class="section product product--reverse reveal" id="reaction-wheel">
+  <div class="wrap product-grid">
+    <div class="product-visual">
+      <div class="diagram-frame bracket-frame">
+        <span class="corner corner-tl" aria-hidden="true"></span>
+        <span class="corner corner-tr" aria-hidden="true"></span>
+        <span class="corner corner-bl" aria-hidden="true"></span>
+        <span class="corner corner-br" aria-hidden="true"></span>
+        <img class="diagram" src="images/reaction-wheel-diagram.svg" alt="Diagram of the AsterAxis RW-10 reaction wheel showing the flywheel rotor above the motor housing" loading="lazy" />
+      </div>
+    </div>
+    <div class="product-copy">
+      <p class="eyebrow">Actuation</p>
+      <h2>Reaction Wheel</h2>
+      <p class="product-model">AsterAxis RW-10 &middot; Single-axis momentum wheel</p>
+      <p class="lead">A brushless reaction wheel for continuous attitude control and precision slews. Three AsterAxis RW-10 units provide continuous 3-axis attitude control for missions requiring controlled pointing and slews.</p>
+      <ul class="feature-list">
+        <li>Low static and dynamic imbalance by design, intended to reduce jitter at high slew rates</li>
+        <li>Sealed bearing assembly designed for continuous operation</li>
+      </ul>
+      <div class="spec-table-wrap">
+        <table class="spec-table">
+          <tbody>
+            <tr><th scope="row">Max torque</th><td>1.2 mN&middot;m</td></tr>
+            <tr><th scope="row">Momentum storage</th><td>5 mN&middot;m&middot;s</td></tr>
+            <tr><th scope="row">Max speed</th><td>&plusmn;6,500 RPM</td></tr>
+            <tr><th scope="row">Power</th><td>0.35 W nominal / 1.8 W peak @ 12V</td></tr>
+            <tr><th scope="row">Mass</th><td>92 g</td></tr>
+            <tr><th scope="row">Envelope</th><td>30 &times; 30 &times; 32 mm</td></tr>
+            <tr><th scope="row">Interface</th><td>I&sup2;C / UART</td></tr>
+            <tr><th scope="row">Operating temp.</th><td>&minus;20&deg;C to +60&deg;C</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <a class="btn btn-ghost small" href="mailto:contact@asteraxis.com?subject=AsterAxis%20RW-10%20Datasheet%20Request">Request Full Datasheet &rarr;</a>
+    </div>
+  </div>
+</section>
+
+<section class="section product reveal" id="magnetorquer">
+  <div class="wrap product-grid">
+    <div class="product-visual">
+      <div class="diagram-frame bracket-frame">
+        <span class="corner corner-tl" aria-hidden="true"></span>
+        <span class="corner corner-tr" aria-hidden="true"></span>
+        <span class="corner corner-bl" aria-hidden="true"></span>
+        <span class="corner corner-br" aria-hidden="true"></span>
+        <img class="diagram" src="images/magnetorquer-diagram.svg" alt="Diagram of the AsterAxis MTQ-1 magnetorquer coil showing terminal pads and winding" loading="lazy" />
+      </div>
+    </div>
+    <div class="product-copy">
+      <p class="eyebrow">Actuation</p>
+      <h2>Magnetorquer</h2>
+      <p class="product-model">AsterAxis MTQ-1 &middot; Air-core torque rod</p>
+      <p class="lead">A current-driven coil that produces magnetic torque by interacting with Earth's magnetic field, with no moving parts. AsterAxis MTQ-1 is used for detumbling after deployment and for momentum dumping before the reaction wheels saturate.</p>
+      <ul class="feature-list">
+        <li>No moving mechanical parts or bearing lubrication requirements</li>
+        <li>Sized for either standalone B-dot detumble or AsterAxis CB-1-coordinated desaturation</li>
+        <li>Available in rod or air-core coil configurations for tight volume budgets</li>
+      </ul>
+      <div class="spec-table-wrap">
+        <table class="spec-table">
+          <tbody>
+            <tr><th scope="row">Magnetic moment</th><td>0.2 A&middot;m&sup2;</td></tr>
+            <tr><th scope="row">Power</th><td>200 mW @ 5V</td></tr>
+            <tr><th scope="row">Mass</th><td>55 g</td></tr>
+            <tr><th scope="row">Envelope</th><td>&#8960;20 &times; 70 mm</td></tr>
+            <tr><th scope="row">Interface</th><td>PWM drive</td></tr>
+            <tr><th scope="row">Operating temp.</th><td>&minus;40&deg;C to +70&deg;C</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <a class="btn btn-ghost small" href="mailto:contact@asteraxis.com?subject=AsterAxis%20MTQ-1%20Datasheet%20Request">Request Full Datasheet &rarr;</a>
+    </div>
+  </div>
+</section>
+
+<section class="section integration reveal" id="integration">
+  <div class="wrap integration-grid">
+    <div class="integration-visual bracket-frame">
+      <span class="corner corner-tl" aria-hidden="true"></span>
+      <span class="corner corner-tr" aria-hidden="true"></span>
+      <span class="corner corner-bl" aria-hidden="true"></span>
+      <span class="corner corner-br" aria-hidden="true"></span>
+      <img src="images/integration-unit.png" alt="Rendering of the AsterAxis Plug-and-Play 0.5U ADCS integrated module" width="744" height="557" loading="lazy" />
+    </div>
+    <div class="integration-copy">
+      <p class="eyebrow">Integration</p>
+      <h2>Plug-and-Play 0.5U ADCS</h2>
+      <p class="lead">A complete attitude control system in a single 0.5U module. Four reaction wheels, three magnetorquers, and the ADCS control board are integrated into one compact unit, reducing the hardware and integration work required on the spacecraft.</p>
+      <ul class="feature-list">
+        <li>4 reaction wheels</li>
+        <li>3 magnetorquers</li>
+        <li>Integrated ADCS control board</li>
+        <li>0.5U form factor</li>
+        <li>Single integrated unit</li>
+        <li>Designed for direct spacecraft integration</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section engineering reveal" id="engineering">
+  <div class="wrap">
+    <p class="eyebrow">Engineering</p>
+    <h2>Environmental Design</h2>
+    <p class="lead">AsterAxis modules are designed for the launch and operating environments expected in CubeSat missions.</p>
+    <div class="feature-grid">
+      <div class="feature-item">
+        <svg class="feature-icon" viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="19" class="dg-rim-stroke" stroke-width="2"/><rect x="21" y="11" width="6" height="19" rx="3" class="dg-line" stroke-width="2"/><circle cx="24" cy="32" r="4.5" class="dg-accent2"/><line x1="31" y1="15" x2="35" y2="15" class="dg-line" stroke-width="2"/><line x1="31" y1="21" x2="35" y2="21" class="dg-line" stroke-width="2"/></svg>
+        <h3>Thermal-Vacuum Testing</h3>
+        <p>Thermal-vacuum testing is used during development to evaluate operation across the specified temperature range.</p>
+      </div>
+      <div class="feature-item">
+        <svg class="feature-icon" viewBox="0 0 48 48" fill="none"><rect x="6" y="6" width="36" height="36" rx="4" class="dg-rim-stroke" stroke-width="2"/><polyline points="10,24 16,24 19,13 25,35 28,24 38,24" class="dg-accent-line" fill="none" stroke-linejoin="round" stroke-linecap="round"/></svg>
+        <h3>Vibration &amp; Shock</h3>
+        <p>Designed to withstand CubeSat launch vibration and shock environments.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section applications reveal" id="applications">
+  <div class="wrap">
+    <p class="eyebrow">Applications</p>
+    <h2>Target Applications</h2>
+    <div class="app-grid">
+      <div class="app-item">
+        <span class="app-tag">Mission Type</span>
+        <div>
+          <h3>Earth Observation</h3>
+          <p>Attitude control for Earth-observation payloads on 3U&ndash;12U CubeSat platforms.</p>
+        </div>
+      </div>
+      <div class="app-item">
+        <span class="app-tag">Mission Type</span>
+        <div>
+          <h3>Communications &amp; IoT Constellations</h3>
+          <p>Attitude control for communication payloads and antenna pointing.</p>
+        </div>
+      </div>
+      <div class="app-item">
+        <span class="app-tag">Mission Type</span>
+        <div>
+          <h3>Technology Demonstration</h3>
+          <p>Attitude control hardware for technology demonstration missions, provided with integration documentation.</p>
+        </div>
+      </div>
+      <div class="app-item">
+        <span class="app-tag">Mission Type</span>
+        <div>
+          <h3>Science &amp; University Missions</h3>
+          <p>Attitude control hardware for science and university CubeSat missions, with integration documentation provided.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section contact reveal" id="contact">
+  <div class="wrap">
+    <div class="contact-panel bracket-frame">
+      <span class="corner corner-tl" aria-hidden="true"></span>
+      <span class="corner corner-tr" aria-hidden="true"></span>
+      <span class="corner corner-bl" aria-hidden="true"></span>
+      <span class="corner corner-br" aria-hidden="true"></span>
+      <p class="eyebrow">Contact</p>
+      <h2>Ready to Integrate?</h2>
+      <p class="lead">Send us your mission parameters (bus size, orbit, pointing requirements) and we'll recommend a configuration.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="mailto:contact@asteraxis.com?subject=Datasheet%20Request">Request a Datasheet</a>
+        <a class="btn btn-ghost" href="mailto:contact@asteraxis.com?subject=Mission%20Inquiry">Talk to Engineering</a>
+      </div>
+      <p class="contact-note">contact@asteraxis.com &middot; response within 2 business days</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <img class="footer-logo" src="images/logo-footer.png" alt="AsterAxis" width="480" height="345" />
+      <p>ADCS components for small satellites.</p>
+    </div>
+    <div class="footer-col">
+      <p class="footer-heading">Systems</p>
+      <a href="#control-board">Control Board</a>
+      <a href="#reaction-wheel">Reaction Wheel</a>
+      <a href="#magnetorquer">Magnetorquer</a>
+    </div>
+    <div class="footer-col">
+      <p class="footer-heading">Company</p>
+      <a href="#integration">Integration</a>
+      <a href="#engineering">Engineering</a>
+      <a href="#applications">Applications</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <p>&copy; <span id="year">2026</span> AsterAxis. Specifications subject to change without notice.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

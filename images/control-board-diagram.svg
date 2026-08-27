@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" role="img" aria-label="Diagram of the AsterAxis CB-1 control board showing the processor, mounting holes, and edge connector">
+  <style>
+    .cbdg-fill-surface{fill:#17202F;}
+    .cbdg-rim-stroke{stroke:#26314A;}
+    .cbdg-line{stroke:#909BB0;stroke-width:2;}
+    .cbdg-accent-line{stroke:#35C8DB;stroke-width:2.2;}
+    .cbdg-accent2{fill:#EA4A88;}
+  </style>
+          <rect x="34" y="30" width="152" height="140" rx="6" class="cbdg-fill-surface cbdg-rim-stroke" stroke-width="2"/>
+          <circle cx="48" cy="44" r="5" fill="none" class="cbdg-rim-stroke" stroke-width="2"/>
+          <circle cx="172" cy="44" r="5" fill="none" class="cbdg-rim-stroke" stroke-width="2"/>
+          <circle cx="48" cy="156" r="5" fill="none" class="cbdg-rim-stroke" stroke-width="2"/>
+          <circle cx="172" cy="156" r="5" fill="none" class="cbdg-rim-stroke" stroke-width="2"/>
+          <rect x="80" y="62" width="60" height="60" fill="none" class="cbdg-line" stroke-width="2"/>
+          <rect x="80" y="62" width="60" height="60" fill="none" class="cbdg-accent-line" stroke-dasharray="2 6" opacity="0.5"/>
+          <g class="cbdg-line" stroke-width="1.5">
+            <line x1="88" y1="62" x2="88" y2="53"/>
+            <line x1="100" y1="62" x2="100" y2="53"/>
+            <line x1="112" y1="62" x2="112" y2="53"/>
+            <line x1="124" y1="62" x2="124" y2="53"/>
+            <line x1="132" y1="62" x2="132" y2="53"/>
+            <line x1="88" y1="122" x2="88" y2="131"/>
+            <line x1="100" y1="122" x2="100" y2="131"/>
+            <line x1="112" y1="122" x2="112" y2="131"/>
+            <line x1="124" y1="122" x2="124" y2="131"/>
+            <line x1="132" y1="122" x2="132" y2="131"/>
+          </g>
+          <circle cx="110" cy="92" r="4" class="cbdg-accent2"/>
+          <g class="cbdg-line" stroke-width="1.5" fill="none">
+            <rect x="46" y="70" width="16" height="9"/>
+            <rect x="46" y="90" width="16" height="9"/>
+            <rect x="158" y="70" width="16" height="9"/>
+            <rect x="158" y="90" width="16" height="9"/>
+          </g>
+          <g class="cbdg-fill-surface cbdg-rim-stroke" stroke-width="1.5">
+            <rect x="46" y="162" width="8" height="22"/>
+            <rect x="58" y="162" width="8" height="22"/>
+            <rect x="70" y="162" width="8" height="22"/>
+            <rect x="82" y="162" width="8" height="22"/>
+            <rect x="94" y="162" width="8" height="22"/>
+            <rect x="106" y="162" width="8" height="22"/>
+            <rect x="118" y="162" width="8" height="22"/>
+            <rect x="130" y="162" width="8" height="22"/>
+            <rect x="142" y="162" width="8" height="22"/>
+            <rect x="154" y="162" width="8" height="22"/>
+            <rect x="166" y="162" width="8" height="22"/>
+          </g>
+        </svg>

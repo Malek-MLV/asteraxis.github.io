@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Diagram of the AsterAxis RW-10 reaction wheel showing the flywheel rotor above the motor housing">
+          <style>
+            .rwdg-line { fill: none; stroke: #5dcee8; stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
+            .rwdg-accent { fill: none; stroke: #5dcee8; stroke-width: 2; stroke-linecap: round; }
+          </style>
+          <ellipse class="rwdg-line" cx="200" cy="140" rx="80" ry="22" />
+          <path class="rwdg-line" d="M 120 140 v 12 A 80 22 0 0 0 280 152 v -12" />
+          <path class="rwdg-line" d="M 194 163 v 37" />
+          <path class="rwdg-line" d="M 206 163 v 37" />
+          <path class="rwdg-line" d="M 194 200 A 6 2.5 0 0 0 206 200" />
+          <ellipse class="rwdg-line" cx="200" cy="210" rx="60" ry="18" />
+          <ellipse class="rwdg-line" cx="200" cy="210" rx="52" ry="14" />
+          <path class="rwdg-line" d="M 140 210 v 65 A 60 18 0 0 0 260 275 v -65" />
+          <path class="rwdg-accent" d="M 145 215 v 52" />
+          <path class="rwdg-accent" d="M 150 218 v 52" />
+          <path class="rwdg-accent" d="M 155 220 v 51" />
+          <path class="rwdg-accent" d="M 255 215 v 52" />
+          <path class="rwdg-accent" d="M 250 218 v 52" />
+          <path class="rwdg-accent" d="M 245 220 v 51" />
+          <path class="rwdg-accent" d="M 240 222 v 50" />
+        </svg>
